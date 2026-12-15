@@ -1,0 +1,9 @@
+.venv/
+.cache/
+.DS_Store
+__pycache__/
+data/
+output/
+runs/
+results/**/checkpoints/
+results/**/predictions.csv
