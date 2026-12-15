@@ -1,0 +1,119 @@
+Split seed 42: 54000 train, 6000 validation, 10000 official test images
+Training seeds: 42, 43, 44; epochs: 10; output: resolution-study
+seed=42 MLP 01/10  train=78.15%  val=83.88%  0.3s
+seed=42 MLP 02/10  train=85.31%  val=86.77%  0.2s
+seed=42 MLP 03/10  train=86.43%  val=88.02%  0.2s
+seed=42 MLP 04/10  train=87.61%  val=87.80%  0.2s
+seed=42 MLP 05/10  train=88.12%  val=88.63%  0.2s
+seed=42 MLP 06/10  train=88.53%  val=88.12%  0.2s
+seed=42 MLP 07/10  train=89.00%  val=87.67%  0.2s
+seed=42 MLP 08/10  train=89.43%  val=89.45%  0.2s
+seed=42 MLP 09/10  train=89.81%  val=88.98%  0.2s
+seed=42 MLP 10/10  train=90.15%  val=89.23%  0.2s
+seed=42 CNN 01/10  train=77.46%  val=84.07%  5.1s
+seed=42 CNN 02/10  train=85.96%  val=87.43%  5.0s
+seed=42 CNN 03/10  train=87.46%  val=89.17%  5.0s
+seed=42 CNN 04/10  train=88.89%  val=89.50%  5.0s
+seed=42 CNN 05/10  train=89.50%  val=90.40%  5.0s
+seed=42 CNN 06/10  train=90.07%  val=90.03%  5.0s
+seed=42 CNN 07/10  train=90.70%  val=90.62%  5.0s
+seed=42 CNN 08/10  train=91.12%  val=90.92%  5.0s
+seed=42 CNN 09/10  train=91.39%  val=91.27%  5.0s
+seed=42 CNN 10/10  train=91.83%  val=91.20%  5.0s
+seed=42 CNN + augmentation 01/10  train=73.90%  val=81.75%  5.1s
+seed=42 CNN + augmentation 02/10  train=82.41%  val=86.65%  5.1s
+seed=42 CNN + augmentation 03/10  train=84.13%  val=87.88%  5.1s
+seed=42 CNN + augmentation 04/10  train=85.38%  val=88.27%  5.1s
+seed=42 CNN + augmentation 05/10  train=86.04%  val=88.92%  5.1s
+seed=42 CNN + augmentation 06/10  train=86.73%  val=89.27%  5.2s
+seed=42 CNN + augmentation 07/10  train=87.01%  val=89.53%  5.2s
+seed=42 CNN + augmentation 08/10  train=87.52%  val=89.43%  5.1s
+seed=42 CNN + augmentation 09/10  train=88.02%  val=90.45%  5.1s
+seed=42 CNN + augmentation 10/10  train=88.34%  val=90.18%  5.1s
+seed=43 MLP 01/10  train=78.07%  val=84.62%  0.2s
+seed=43 MLP 02/10  train=84.82%  val=86.02%  0.2s
+seed=43 MLP 03/10  train=86.35%  val=85.43%  0.2s
+seed=43 MLP 04/10  train=87.28%  val=88.22%  0.2s
+seed=43 MLP 05/10  train=87.76%  val=87.93%  0.2s
+seed=43 MLP 06/10  train=88.36%  val=87.72%  0.2s
+seed=43 MLP 07/10  train=88.83%  val=88.58%  0.2s
+seed=43 MLP 08/10  train=89.24%  val=88.47%  0.2s
+seed=43 MLP 09/10  train=89.52%  val=88.68%  0.2s
+seed=43 MLP 10/10  train=89.95%  val=89.28%  0.2s
+seed=43 CNN 01/10  train=77.27%  val=85.68%  5.0s
+seed=43 CNN 02/10  train=86.19%  val=87.77%  5.0s
+seed=43 CNN 03/10  train=87.90%  val=87.30%  5.0s
+seed=43 CNN 04/10  train=89.00%  val=90.23%  5.2s
+seed=43 CNN 05/10  train=89.73%  val=90.00%  5.0s
+seed=43 CNN 06/10  train=90.38%  val=90.27%  5.0s
+seed=43 CNN 07/10  train=90.86%  val=91.33%  4.9s
+seed=43 CNN 08/10  train=91.50%  val=91.15%  4.9s
+seed=43 CNN 09/10  train=91.56%  val=91.57%  4.9s
+seed=43 CNN 10/10  train=92.18%  val=91.65%  5.0s
+seed=43 CNN + augmentation 01/10  train=73.57%  val=82.98%  5.2s
+seed=43 CNN + augmentation 02/10  train=82.17%  val=85.75%  5.2s
+seed=43 CNN + augmentation 03/10  train=84.12%  val=84.57%  5.1s
+seed=43 CNN + augmentation 04/10  train=85.40%  val=88.75%  5.2s
+seed=43 CNN + augmentation 05/10  train=86.02%  val=88.73%  5.1s
+seed=43 CNN + augmentation 06/10  train=86.53%  val=87.82%  5.4s
+seed=43 CNN + augmentation 07/10  train=87.04%  val=89.98%  5.4s
+seed=43 CNN + augmentation 08/10  train=87.51%  val=89.50%  5.1s
+seed=43 CNN + augmentation 09/10  train=87.90%  val=89.95%  5.1s
+seed=43 CNN + augmentation 10/10  train=88.28%  val=90.70%  5.1s
+seed=44 MLP 01/10  train=77.85%  val=84.07%  0.2s
+seed=44 MLP 02/10  train=84.77%  val=86.57%  0.2s
+seed=44 MLP 03/10  train=86.28%  val=86.57%  0.2s
+seed=44 MLP 04/10  train=87.12%  val=87.77%  0.2s
+seed=44 MLP 05/10  train=87.72%  val=88.42%  0.2s
+seed=44 MLP 06/10  train=88.47%  val=88.13%  0.2s
+seed=44 MLP 07/10  train=88.72%  val=88.50%  0.2s
+seed=44 MLP 08/10  train=89.29%  val=88.52%  0.2s
+seed=44 MLP 09/10  train=89.64%  val=88.28%  0.2s
+seed=44 MLP 10/10  train=89.84%  val=89.40%  0.2s
+seed=44 CNN 01/10  train=76.27%  val=84.00%  5.0s
+seed=44 CNN 02/10  train=85.34%  val=86.38%  5.0s
+seed=44 CNN 03/10  train=87.14%  val=87.85%  5.0s
+seed=44 CNN 04/10  train=88.39%  val=88.38%  5.0s
+seed=44 CNN 05/10  train=89.04%  val=90.27%  5.0s
+seed=44 CNN 06/10  train=89.80%  val=90.07%  5.1s
+seed=44 CNN 07/10  train=90.31%  val=90.33%  5.1s
+seed=44 CNN 08/10  train=90.88%  val=90.58%  5.1s
+seed=44 CNN 09/10  train=91.11%  val=91.07%  5.0s
+seed=44 CNN 10/10  train=91.54%  val=91.57%  5.0s
+seed=44 CNN + augmentation 01/10  train=73.66%  val=81.28%  5.1s
+seed=44 CNN + augmentation 02/10  train=82.23%  val=83.32%  5.2s
+seed=44 CNN + augmentation 03/10  train=84.17%  val=86.05%  5.1s
+seed=44 CNN + augmentation 04/10  train=85.17%  val=86.77%  5.2s
+seed=44 CNN + augmentation 05/10  train=85.90%  val=88.72%  5.1s
+seed=44 CNN + augmentation 06/10  train=86.67%  val=89.07%  5.1s
+seed=44 CNN + augmentation 07/10  train=87.18%  val=89.38%  5.1s
+seed=44 CNN + augmentation 08/10  train=87.47%  val=89.08%  5.1s
+seed=44 CNN + augmentation 09/10  train=87.68%  val=89.32%  5.1s
+seed=44 CNN + augmentation 10/10  train=88.02%  val=90.25%  5.1s
+seed=42 MLP 28x28 accuracy=87.88% macro F1=0.8777
+seed=42 MLP 14x14 accuracy=82.04% macro F1=0.8080
+seed=42 MLP 7x7 accuracy=63.74% macro F1=0.6106
+seed=42 CNN 28x28 accuracy=90.19% macro F1=0.9008
+seed=42 CNN 14x14 accuracy=77.64% macro F1=0.7716
+seed=42 CNN 7x7 accuracy=56.35% macro F1=0.5064
+seed=42 CNN + augmentation 28x28 accuracy=88.71% macro F1=0.8873
+seed=42 CNN + augmentation 14x14 accuracy=87.15% macro F1=0.8721
+seed=42 CNN + augmentation 7x7 accuracy=84.43% macro F1=0.8440
+seed=43 MLP 28x28 accuracy=87.64% macro F1=0.8752
+seed=43 MLP 14x14 accuracy=82.05% macro F1=0.8133
+seed=43 MLP 7x7 accuracy=68.52% macro F1=0.6505
+seed=43 CNN 28x28 accuracy=90.63% macro F1=0.9051
+seed=43 CNN 14x14 accuracy=78.91% macro F1=0.7792
+seed=43 CNN 7x7 accuracy=52.24% macro F1=0.4688
+seed=43 CNN + augmentation 28x28 accuracy=89.11% macro F1=0.8911
+seed=43 CNN + augmentation 14x14 accuracy=86.95% macro F1=0.8687
+seed=43 CNN + augmentation 7x7 accuracy=83.80% macro F1=0.8340
+seed=44 MLP 28x28 accuracy=87.75% macro F1=0.8774
+seed=44 MLP 14x14 accuracy=82.54% macro F1=0.8197
+seed=44 MLP 7x7 accuracy=64.66% macro F1=0.6218
+seed=44 CNN 28x28 accuracy=89.96% macro F1=0.9002
+seed=44 CNN 14x14 accuracy=76.65% macro F1=0.7609
+seed=44 CNN 7x7 accuracy=53.85% macro F1=0.4898
+seed=44 CNN + augmentation 28x28 accuracy=88.27% macro F1=0.8833
+seed=44 CNN + augmentation 14x14 accuracy=86.67% macro F1=0.8675
+seed=44 CNN + augmentation 7x7 accuracy=83.83% macro F1=0.8384
